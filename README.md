@@ -8,6 +8,17 @@ cada astro, y las criaturas de cada superficie en `SURFACE_LIFE`. La escena 3D
 vive en `components/solar-system-scene.tsx` (viaje en nave, terrenos y
 flora/fauna incluidos).
 
+### Playlist del planeta Melodía
+
+Las canciones viven en `public/music`. Al entrar al planeta Melodía aparece un
+robot DJ: al tocarlo se abre una playlist con todos los archivos de audio de esa
+carpeta. También puedes abrirla con el botón azul de la tarjeta del planeta.
+
+Si quieres personalizar el título o el artista de una canción, añádela a
+`TRACK_DETAILS` en `lib/music.ts`. Las canciones que no estén ahí usan el nombre
+del archivo como título. Para agregar música nueva basta con copiar el archivo a
+`public/music` y recargar la página.
+
 ## Getting Started
 
 First, run the development server:
