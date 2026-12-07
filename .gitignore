@@ -24,6 +24,11 @@
 .DS_Store
 *.pem
 
+# ssh keys (never commit private keys)
+/llave_ssh
+/llave_ssh.pub
+*.key
+
 # debug
 npm-debug.log*
 yarn-debug.log*
